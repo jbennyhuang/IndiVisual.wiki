@@ -68,7 +68,7 @@ request(options, (err, response, body) => {
 <b> Expected error </b>
 ```
 {
-   'success':false,
+   'success': false,
    'body': {
       "traceback": "Traceback (most recent call last):\r\n  
          File \"routes\\pyscripts\\python-scripts\\somescript.py\", line 11, in <module>\r\n    
