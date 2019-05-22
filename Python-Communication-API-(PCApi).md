@@ -1,5 +1,5 @@
 # Python Communication API
-The PCApi executes a Python script and returns anything that was printed (through stdio) by the script. 
+The PCApi runs on port 9000 and executes a Python script and returns anything that was printed (through stdio) by the script. 
 
 ## Usage
 For the time being, the request to the API will require 2 query fields: `scriptName` and `args`. The `scriptName` is simply the name of the script that you wish to execute, and `args` is usually an array of data that will be passed to the script as inputs (through stdio).
@@ -10,7 +10,7 @@ Below is an example on how to use the API.
 <b> In Node.Js Server </b>
 ```javascript
 let options = {
-   url: `http://localhost:9000/pyscripts,
+   url: 'http://localhost:9000/pyscripts',
    methods: 'GET',
    qs: {
       scriptName: 'somescripts.py',
@@ -52,7 +52,7 @@ If in our request we do not give enough arguments, we may come across some error
 <b> In Node.Js Server </b>
 ```javascript
 let options = {
-   url: `http://localhost:9000/pyscripts,
+   url: 'http://localhost:9000/pyscripts',
    methods: 'GET',
    qs: {
       scriptName: 'somescripts.py',
