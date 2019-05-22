@@ -14,7 +14,7 @@ let options = {
    methods: 'GET',
    qs: {
       scriptName: 'somescripts.py',
-      args: '[1,2]'
+      args: '[1, 2]'
    }
 }
 
