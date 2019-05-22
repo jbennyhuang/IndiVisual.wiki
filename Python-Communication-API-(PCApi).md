@@ -77,7 +77,9 @@ request(options, (err, response, body) => {
          y = int(args[2])\r\n
          IndexError: list index out of range\r\n",
       "executable":"py",
-      "options":null,"script":"routes\\pyscripts\\python-scripts\\somescript.py","args":[1],"exitCode":1
+      "options":null,"script":"routes\\pyscripts\\python-scripts\\somescript.py",
+      "args":[1],
+      "exitCode":1
    }
 }
 ```
