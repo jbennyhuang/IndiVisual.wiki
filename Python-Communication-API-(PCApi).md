@@ -74,7 +74,8 @@ request(options, (err, response, body) => {
          File \"routes\\pyscripts\\python-scripts\\somescript.py\", line 11, in <module>\r\n    
          main()\r\n  
          File \"routes\\pyscripts\\python-scripts\\somescript.py\", line 7, in main\r\n    
-         y = int(args[2])\r\nIndexError: list index out of range\r\n",
+         y = int(args[2])\r\n
+         IndexError: list index out of range\r\n",
       "executable":"py",
       "options":null,"script":"routes\\pyscripts\\python-scripts\\somescript.py","args":[1],"exitCode":1
    }
