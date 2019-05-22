@@ -1,5 +1,5 @@
 # Python Communication API
-The PCApi runs on port 9000 and executes a Python script and returns anything that was printed (through stdio) by the script. 
+The PCApi runs on port 9000. It executes a Python script and returns anything that was printed (through stdio) by the script. 
 
 ## Usage
 For the time being, the request to the API will require 2 query fields: `scriptName` and `args`. The `scriptName` is simply the name of the script that you wish to execute, and `args` is usually an array of data that will be passed to the script as inputs (through stdio).
