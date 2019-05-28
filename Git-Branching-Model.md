@@ -14,7 +14,7 @@ To make the working environment more organized and easier to test, we will creat
 
 ## Member Branches
 
-When you are working on a specific feature ```<FEATURE>```, you will always branch off from ```origin/<FEATURE>``` and create a new branch called ```origin/<FEATURE>/<YOUR_NAME>```. All the changes that you make should be made to that branch only before any merging. This is to avoid overwriting useful code from other members.
+When you are working on a specific feature ```<FEATURE>```, you will always branch off from ```origin/<FEATURE>``` and create a new branch called ```origin/<YOUR_NAME>/<FEATURE>```. All the changes that you make should be made to that branch only before any merging. This is to avoid overwriting useful code from other members.
 
 ## Procedures for Each Sprint
 
