@@ -35,3 +35,8 @@ When you are working on a specific feature ```<FEATURE>```, you will always bran
    - ```origin/develop``` will be merged into ```origin/master```
    - The remaining feature branches will be merged into ```origin/develop```
 2. Merge issues will be dealt with before the beginning of the subsequent sprint
+
+### TODO's
+- What about hotfixes
+- Procedures for creating branches
+- Better wording/definitions for some terms
