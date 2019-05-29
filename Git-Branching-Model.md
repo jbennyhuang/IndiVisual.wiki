@@ -26,7 +26,7 @@ When you are working on a specific feature ```<FEATURE>```, you will always bran
 ### During the Sprint
 1. Any work that you do should be done on ```origin/<FEATURE>/<YOUR_NAME>```
 2. When you are done with a task, you want to create a pull request to merge your branch into ```origin/<FEATURE>```
-3. Repeat steps 1-2 for any other task of any other feature
+3. Repeat steps 1-2 for any other task of any feature
 
 ### End of Sprint
 1. Feature branches will be evaluated and we will proceed as follows:
