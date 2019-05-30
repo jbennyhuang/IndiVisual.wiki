@@ -9,18 +9,20 @@ Below is an example on how to use the API.
 
 <b> In Node.Js Server </b>
 ```javascript
-let options = {
-   url: 'http://localhost:9000/pyscripts',
-   methods: 'GET',
-   qs: {
-      scriptName: 'somescripts.py',
-      args: '[1,2]'
+app.get('/', (req, res) => {
+   let options = {
+      url: 'http://localhost:9000/pyscripts',
+      methods: 'GET',
+      qs: {
+         scriptName: 'somescripts.py',
+         args: '[1,2]'
+      }
    }
-}
 
-request(options, (err, response, body) => {
-   if (err) throw err;
-   else res.send(body);
+   request(options, (err, response, body) => {
+      if (err) throw err;
+      else res.send(body);
+   });
 });
 ```
 
