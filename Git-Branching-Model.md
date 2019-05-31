@@ -53,20 +53,16 @@ Bug branches will differ from hotfix branches by the convention that bug branche
 # How to Sourcetree
 This is how you can easily create branches very easily with <a href="https://www.sourcetreeapp.com/"> Sourcetree </a>. Below is an example on how to create a feature branch and a member branch associated with that feature. First, pull the ```origin/develop``` branch. To do that, go under ```REMOTES/origin/develop``` (on the left) and double click. You will see a pop up window; simply click ```OK```. Note that you will be automatically checked out on whichever branch you are creating. 
 
-<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/pull_develop.PNG" width=75% height=75%>
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/pull_develop.PNG">
 
 Next you will want to create a feature branch (if it's not already existent) from the development branch. While checked out on ```origin/develop```, click on ```Branch``` at the top. You will see the following pop up window; name the branch according to the feature you will be working on. 
 
-<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_feature.PNG" width=75% height=75%>
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_feature.PNG">
 
 To create a member branch, simply branch off from the feature branch and name the branch accordingly. 
 
-<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_member.PNG" width=75% height=75%>
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_member.PNG">
 
 Finally, you want to push your local branches that you just created onto remote branches. Click on ```Push``` at the top. You will see the following pop up window; select the branches that you want to push. Sourcetree will automatically fill in the remote branch name to match your local branch name for you, so do not change anything there.
 
-<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/push_branch.PNG" width=75% height=75%>
-
-### TODO's
-- Procedures for creating branches
-- Better wording/definitions for some terms
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/push_branch.PNG">
