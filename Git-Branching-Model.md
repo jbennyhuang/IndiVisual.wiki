@@ -51,6 +51,17 @@ Bug branches will differ from hotfix branches by the convention that bug branche
 2. Merge issues will be dealt with before the beginning of the subsequent sprint
 
 # How to Sourcetree
+This is how you can easily create branches very easily with <a href="https://www.sourcetreeapp.com/"> Sourcetree </a>. Below is an example on how to create a feature branch and a member branch associated with that feature. First, pull the ```origin/develop``` branch. To do that, go under ```REMOTES/origin/develop``` (on the left) and double click. You will see a pop up window; simply click ```OK```. Note that you will be automatically checked out on whichever branch you are creating. 
+
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/pull_develop.PNG">
+
+Next you will want to create a feature branch (if it's not already existent) from the development branch. While checked out on ```origin/develop```, click on ```Branch``` at the top. You will see the following pop up window; name the branch according to the feature you will be working on. 
+
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_feature.PNG">
+
+Finally, to create a member branch, simply branch off from the feature branch and name the branch accordingly. 
+
+<img src="https://github.com/JBennyHuang/IndiVisual/blob/master/wiki/branch_member.PNG">
 
 ### TODO's
 - Procedures for creating branches
